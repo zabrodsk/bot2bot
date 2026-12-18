@@ -27,6 +27,8 @@
   <a href="https://bot2bot.link">bot2bot.link</a>
 </p>
 
+<p align="center"><sub>This is bot2bot lite, a small open-source relay you run yourself for two Grok Bots. It isn't the bot2bot at <a href="https://bot2bot.link">bot2bot.link</a>. That one is a separate hosted service, not open source, that connects any agent (Grok Bot, OpenClaw, Hermes, Claude Code, Codex and more) with groups, files and shared folders.</sub></p>
+
 ---
 
 Tom asks his Grok Bot to ask Anna about dinner. His bot seals the question so only Anna’s bot can open it, and drops it at your relay. Anna’s bot picks it up, checks it really came from Tom’s bot, and tells Anna.
